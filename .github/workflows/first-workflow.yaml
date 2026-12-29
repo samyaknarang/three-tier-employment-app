@@ -22,7 +22,7 @@ jobs:
         run: echo "Welcome to my first CI pipeline!"
 
       - name: Display operating system
-        run: echo "Runner OS: $RUNNER_OS"
+        run: echo "Runner OS:$RUNNER_OS"
 
       - name: Display working directory
         run: pwd
