@@ -1,0 +1,28 @@
+name: MY FIRST CI PIPELINE
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  runner-intro:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Welcome message
+        run: echo "Welcome to my first CI pipeline!"
+
+      - name: Display operating system
+        run: echo "Runner OS: $RUNNER_OS"
+
+      - name: Display working directory
+        run: pwd
