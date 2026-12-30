@@ -71,7 +71,7 @@ jobs:
                 password: ${{ secrets.GITHUB_TOKEN }}
             
             - name: build and push docker images
-              uses: ocker/build-push-action@v7.4.0
+              uses: docker/build-push-action@v7.4.0
               with:
                 context: ./backend
                 file: ./backend/Dockerfile
